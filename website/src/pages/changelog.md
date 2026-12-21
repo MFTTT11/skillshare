@@ -9,6 +9,20 @@ All notable changes to skillshare are documented here. For the full commit histo
 
 ---
 
+## [0.39.0] - 2026-12-21
+
+
+### New Features
+
+* **ui:** list the projects that override a global MCP server ([#1417](https://github.com/runkids/skillshare/issues/1417)) ([0302c00](https://github.com/runkids/skillshare/commit/0302c00f60b8c757d43d867d53fc2611c08d3704)), refs [#1416](https://github.com/runkids/skillshare/issues/1416)
+
+
+### Bug Fixes
+
+* **audit:** flag GitHub OAuth/refresh tokens, AWS session keys and PKCS[#8](https://github.com/runkids/skillshare/issues/8) keys ([#1419](https://github.com/runkids/skillshare/issues/1419)) ([c1b45e5](https://github.com/runkids/skillshare/commit/c1b45e553fa1cd23d02957280c98f0e9f0be6e76))
+* **ui:** keep the dashboard readable at narrow widths ([#1423](https://github.com/runkids/skillshare/issues/1423)) ([7f8bc61](https://github.com/runkids/skillshare/commit/7f8bc61bf27ef6256b97a13ecce959181d9fe306))
+* **ui:** keep the Targets and Projects lists readable at narrow widths ([#1425](https://github.com/runkids/skillshare/issues/1425)) ([eec70f6](https://github.com/runkids/skillshare/commit/eec70f6fd44d8a42431ed0e2d8981f24c83c71da))
+
 ## [0.38.8] - 2026-12-20
 
 ### New Features
